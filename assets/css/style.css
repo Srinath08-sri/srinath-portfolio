@@ -1916,3 +1916,16 @@ footer {
     }
 
 }
+/* Developer Signature */
+.developer-signature {
+    position: fixed;
+    bottom: 8px;
+    left: 10px;
+    font-size: 9px;
+    font-weight: 600;
+    color: rgba(150, 150, 150, 0.45);
+    letter-spacing: 1px;
+    z-index: 999;
+    pointer-events: none;
+    user-select: none;
+}
